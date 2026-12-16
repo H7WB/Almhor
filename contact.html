@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اتصل بنا | شركة المحور</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="logo.jpg" alt="شعار شركة المحور"><span>شركة المحور</span></a>
+    <nav><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="contact.html" aria-current="page">اتصل بنا</a></nav>
+  </header>
+  <main>
+    <h1>اتصل بنا</h1>
+    <section class="panel">
+      <h2>فروعنا</h2>
+      <ul>
+        <li>الفرع الأول: شارع المكاتب</li>
+        <li>الفرع الثاني: شارع أربعين، مجاور كص الأميرات</li>
+      </ul>
+      <p>
+    الهاتف و الواتساب: <a href="tel:07844014440">07844014440</a></p>
+    <l>الانستغرام:almhor1</l>
+    </section>
+    <form id="contact-form" class="panel">
+      <label for="name">الاسم</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">البريد الإلكتروني</label>
+      <input type="email" id="email" name="email" required>
+      <label for="subject">الموضوع</label>
+      <input type="text" id="subject" name="subject" required>
+      <label for="message">الرسالة</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit">إرسال</button>
+      <p id="result" role="status"></p>
+    </form>
+  </main>
+    <footer><p>© 2026 شركة المحور </p>
+  <l>instgram:almhor1</l>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
